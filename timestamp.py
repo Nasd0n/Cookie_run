@@ -10,7 +10,7 @@ from ppadb.client import Client as AdbClient
 # =====================================================================
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 IN_GAME_TEMPLATE_PATH = os.path.join(SCRIPT_DIR, "templates", "in_game.png")
-CONFIDENCE_THRESHOLD = 0.7
+CONFIDENCE_THRESHOLD = 0.5
 
 start_time = None
 final_log = []
